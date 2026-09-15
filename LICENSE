@@ -1,0 +1,93 @@
+ELLEN AUTH — Project Raff — Custom Limited Open Source License
+Version 1.0 — Effective 2026-09-05
+
+Copyright (c) 2026 Project Raff. All rights reserved.
+Auth System: ELLEN AUTH (for branding, public distribution and revenue).
+Repository: https://github.com/tilaksingha/RAFF_AUTH
+
+================================================================
+1. PREAMBLE — INDIVIDUAL PROJECT
+================================================================
+ELLEN AUTH is an individual project created from scratch for Project Raff.
+This license governs the source code, documentation, assets, and all related
+materials in this repository. No association with any third-party auth provider
+is claimed or implied. This is not a fork.
+
+================================================================
+2. LIMITED-TIME OPEN SOURCE
+================================================================
+2.1 The Work is made available as source-visible (open source) for a
+    LIMITED TIME as determined solely by the Developers of Project Raff.
+2.2 After that period, or upon notice in README or by Developers, the Work
+    will become PRIVATE PROPERTY and this limited access may be revoked,
+    restricted, or re-licensed at the Developers' sole discretion.
+2.3 Viewing the source during the open period does not grant any perpetual
+    open-source rights.
+
+================================================================
+3. GRANT — PERSONAL & FAIR USE ONLY
+================================================================
+You are granted a non-exclusive, non-transferable, revocable permission to:
+  (a) View the source for learning and reference;
+  (b) Run a private, non-public instance for PERSONAL and FAIR USE only
+      (e.g., local testing, personal projects not exposed to third parties);
+  (c) Make local modifications for your personal use, provided they remain
+      private and are not distributed.
+
+No other rights are granted.
+
+================================================================
+4. PROHIBITED WITHOUT PRIOR WRITTEN APPROVAL
+================================================================
+Without the PRIOR WRITTEN APPROVAL of the Developers (Project Raff), you
+MUST NOT:
+  (a) Use the Work, in whole or in part, for any COMMERCIAL purpose
+      (including but not limited to selling, renting, sublicensing,
+      offering as a service, integrating into a product or service for
+      revenue, or using to generate revenue directly or indirectly);
+  (b) Publicly host, distribute, publish, mirror, or make available the
+      Work or any derivative, whether for free or for fee;
+  (c) Use the Work for any PUBLIC, organizational, team, client, or
+      third-party use beyond your own personal use;
+  (d) Remove, alter, or obscure any branding (Project Raff / ELLEN AUTH),
+      copyright notices, or license notices;
+  (e) Claim ownership, authorship, or affiliation.
+
+To request approval, contact the Developers via the Support Server link
+configured in .env (SUPPORT_SERVER_LINK) or via GitHub.
+
+================================================================
+5. NO LOOPHOLE EXPLOITATION
+================================================================
+5.1 Any attempt to circumvent, exploit, or abuse any technical, legal, or
+    logical loophole to achieve a prohibited use is expressly prohibited.
+5.2 Examples of prohibited loophole usage (non-exhaustive):
+    - Re-hosting under a different name with minimal changes;
+    - Splitting the Work to argue a part is not covered;
+    - Using the Work via an intermediary or proxy to serve third parties;
+    - Automating key generation or auth for others without approval.
+5.3 If a use is not explicitly permitted in Section 3, it is prohibited.
+
+================================================================
+6. NO WARRANTY & LIABILITY
+================================================================
+THE WORK IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND. DEVELOPERS
+SHALL NOT BE LIABLE FOR ANY DAMAGES ARISING FROM USE.
+
+================================================================
+7. TERMINATION
+================================================================
+Violation of this License automatically terminates your rights. Developers
+may revoke access at any time. Upon termination, you must cease use and
+delete all copies.
+
+================================================================
+8. GOVERNING
+================================================================
+This License is governed by the Developers' jurisdiction. Questions:
+open an issue at https://github.com/tilaksingha/RAFF_AUTH or use
+SUPPORT_SERVER_LINK.
+
+By viewing, cloning, or running the Work, you agree to this License.
+
+— Project Raff, ELLEN AUTH Team
