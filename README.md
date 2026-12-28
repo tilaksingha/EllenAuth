@@ -2,6 +2,14 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=6A0DAD&height=200&section=header&text=ELLEN%20AUTH&fontSize=75&fontColor=ffffff&animation=fadeIn&desc=Project%20Raff%20%E2%80%A2%20Beyond%20Authentication&descAlignY=75&descAlign=50" />
 
+<p>
+  <b>EllenAuth is live in production</b> at <a href="https://auth.ellencloud.app">auth.ellencloud.app</a> ·
+  <a href="https://auth.ellencloud.app/docs">Documentation & API</a> ·
+  <a href="https://auth.ellencloud.app/blog/license-key-authentication-guide-2027">License auth guide (2027)</a> ·
+  <a href="https://auth.ellencloud.app/blog/keyauth-alternative-2027">KeyAuth alternative (2027)</a> ·
+  <a href="https://github.com/tilaksingha/EllenAuth_Examples">SDKs & examples</a>
+</p>
+
 <a href="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=600&color=6A0DAD&center=true&vCenter=true&width=900&height=50&lines=Owner+%E2%86%92+Clients+%E2%86%92+Applications+%E2%86%92+Keys+%E2%86%92+Sessions;Per-Key+HWID+Lock+%7C+AutoComplete+%7C+Sharded+%7C+MongoDB+7;EXE+%7C+DLL+%7C+localhost+%7C+Websites+%E2%80%94+One+Auth+Everywhere">
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=600&color=6A0DAD&center=true&vCenter=true&width=900&height=50&lines=Owner+%E2%86%92+Clients+%E2%86%92+Applications+%E2%86%92+Keys+%E2%86%92+Sessions;Per-Key+HWID+Lock+%7C+AutoComplete+%7C+Sharded+%7C+MongoDB+7;EXE+%7C+DLL+%7C+localhost+%7C+Websites+%E2%80%94+One+Auth+Everywhere" />
 </a>
