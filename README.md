@@ -7,7 +7,7 @@
   <a href="https://auth.ellencloud.app/docs">Documentation & API</a> ·
   <a href="https://auth.ellencloud.app/blog/license-key-authentication-guide-2027">License auth guide (2027)</a> ·
   <a href="https://auth.ellencloud.app/blog/keyauth-alternative-2027">KeyAuth alternative (2027)</a> ·
-  <a href="https://github.com/tilaksingha/EllenAuth_Examples">SDKs & examples</a>
+  <a href="https://auth.ellencloud.app/docs#examples">SDKs & examples</a>
 </p>
 
 <a href="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=600&color=6A0DAD&center=true&vCenter=true&width=900&height=50&lines=Owner+%E2%86%92+Clients+%E2%86%92+Applications+%E2%86%92+Keys+%E2%86%92+Sessions;Per-Key+HWID+Lock+%7C+AutoComplete+%7C+Sharded+%7C+MongoDB+7;EXE+%7C+DLL+%7C+localhost+%7C+Websites+%E2%80%94+One+Auth+Everywhere">
